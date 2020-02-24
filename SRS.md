@@ -1,3 +1,21 @@
+### **1.4 Project Scope:
+The purpose of this site is to facilitate the activities of the club and help the students to know about the club. As, there are quite a few clubs, so it is difficult to operate them at the same time in their own unique way. For this, we are trying to solve this problem as much as possible.
+The use of this (name) management system can be helpful for everyone in this regard. It has various advantages.
+1.	It makes easier to access the data. All the records of the clubs can be stored here so that data can be found when it is needed.
+2.	The recruitment of the clubs can be done online through this app.
+3.	Most of the necessary work for a club event can be done by using this. Such as, room booking, event date, seat booking etc.
+4.	It helps to maintain the communication between the members so that members can help each other or give and take suggestion among themselves. It helps to do the work more precisely and improve the teamwork.
+5.	All the process and instructions of the event can be posted through this and it can save time of everyone.
+
+### 1.5 Risk definition :
+Risk: Following will be the risk involved in my project
+
+The club members talk on the phone or have a meeting before a program or seminar. So they have become used to it and now they think if they doing any work on this website than will faced any problem.
+Solution:
+The solution is they have to understand that through the website work will be much easier within short period.
+
+
+
 ### **2.1 User Classes and Characteristics**
 
 In our system, the control will be in hand of three users. They are:
