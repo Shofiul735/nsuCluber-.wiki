@@ -3,7 +3,9 @@
 In our system, the control will be in hand of three users. They are:
 
 1.Admin(club president)
+
 2.Website User
+
 3.Developer
 
 Admin: Admin has full access to the system. He/She has right to update or change any kind of information in database of his/her club, and also he/she can make event,recruitment and other post by using admin dashboard 
@@ -17,7 +19,9 @@ Our system will be worked as a platform of all the student of NSU who has someho
 Our target user:
 
 1.Admin
+
 2.Club member
+
 3.General Student(Student of NSU who are not involved with club activities but interested to attend club seminar/event) 
 
 Admin: Admin will get benefit from our system. He/She can post the information of club,send email to the specific member of his/her club,also admin can promote his/her club through our system by posting event/seminar information. Admin can recruit new member by using our system
@@ -57,3 +61,85 @@ General Students can easily join any club by using this system. They can booked 
 
         1.Functional Requirement
 	2.Non-functional Requirement
+
+### **3 Requirements**
+
+There will two types of requirements in our project and they are:
+1. Functional requirements.
+2. Non-Functionals requirements.
+
+### **3.1 Functional Requirements**
+**System features:**
+
+**Features of admin:**
+
+1. Event post
+Admin can post any kind of information about events, recruitment, Seminar and
+other information through our system.
+
+2. Club member recruitment
+General student can apply for a club by filling a question form. Admin can recruit
+new member from the applied students after taking a face-to-face viva.
+
+3. New member add to database
+Admin can automatically add the new recruited member into the database and he
+can also remove member from the club.
+
+**Features of general student:**
+
+4. Online registration into the system
+User should register him/herself into the system with name, email, id no. and
+password.
+
+5. Club member communication
+Members of the club can communicate with each other using a group chat box.
+
+6. Event post share
+Club member can see and share the posts about club activities posted by club
+admin.
+
+7. Seat reservation for seminar
+Club member can reserve a seat for a upcoming seminar through our system.
+
+**External Interface Requirements:**
+
+**• Use Interface:**
+
+Front-end software:
+
+Back-end software:
+
+**• Hardware Interface:**
+Windows.
+
+### **3.2 Non-Functional Requirements**
+
+**Performance**
+
+The product will be based on web and has to be run from a web server. The
+product will take initial load time depending on internet connection strength
+which also depends on the media from which the product is running. The
+performance will depend upon hardware components of the client/user. But we
+will try to provide better interactivity to the user which will need less time to load
+
+data and interact with the system. So, ultimately user experience will be
+smoother.
+
+**Safety**
+
+There will be a backup log so that damage or crush data can be recovered by
+using backup log.
+
+**Security**
+
+The customer’s web browser shall never display a user’s password.
+
+**Quality**
+
+Availability: The Club Management System will store the user
+information and give their club related different posts.
+
+Maintainability: The administrators maintain the server for the better
+services.
+
+Usability: It satisfies a maximum number of user needs.
