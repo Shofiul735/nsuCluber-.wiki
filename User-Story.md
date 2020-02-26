@@ -73,3 +73,21 @@ I want to reserve a seat in a club seminar.
 4.Admin can cancel reservation from the system.
 
 ===============================================================
+As a user
+
+I want to be notified about the minutes of the upcoming schedules
+
+Confirmation/Acceptance:
+1. User has to join to the club
+2. User gets notified about next events, seminars and programs.
+3. User must to be seen time schedule of every events.
+4. User gets notified about the event controller and guests by Club application or website.
+
+As a user 
+
+I want to have the authority to add members to the club
+
+Confirmation/Acceptance:
+1. User must be a North South University’s student.
+2. User must submit authenticated information of them such as Name and ID card.
+3. User may choose which club he or she would join.
