@@ -43,3 +43,33 @@ I want to add a recruitment post during the recruitment time
 3.if recruitment post is added successfully in our system ,our system will show a success message otherwise warning 
 
 ===============================================================
+
+As **a user,**
+I want to communicate with club member.
+
+**Confirmation/Acceptance:**
+
+1.User has to join a club.
+
+2.User can send massage to any member of the club.
+
+3.Massages will be seen by the member who it’s sent to.
+
+4.User has to select member, who he/she want to send the massage.
+
+===============================================================
+
+As **a user,**
+I want to reserve a seat in a club seminar.
+
+**Confirmation/Acceptance:**
+
+1.User has to be a North South University student.
+
+2.User has to input his/her name and id for reserving a seat.
+
+3.If the seat is reserved successfully in our system, system will a confirmation massage or warning.
+
+4.Admin can cancel reservation from the system.
+
+===============================================================
