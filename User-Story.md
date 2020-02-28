@@ -91,3 +91,15 @@ Confirmation/Acceptance:
 1. User must be a North South University’s student.
 2. User must submit authenticated information of them such as Name and ID card.
 3. User may choose which club he or she would join.
+
+=====================================================================================
+
+As **a User,**
+
+**I want to share existent post**
+
+**Confirmation/Acceptance**
+1.	User must be an NSU CLUB’s member
+2.	User has to add title (Optional) to share existent post
+3.	If post is shared successfully then system will show a success massage otherwise failed notification
+
