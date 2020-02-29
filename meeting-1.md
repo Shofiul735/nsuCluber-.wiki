@@ -17,9 +17,7 @@ Decisions: Next one week we will work on code standard, programming language and
 Actions:
  <ol>
 	<li>GitHub team</li>
-	<li>Slack and trello</li>
-	<li>Documentation</li> 
-	<li>Coding Standard</li>
+	<li>Slack and trello</li> 
 	<li>Language Selection</li>
 `</ol>
 
@@ -38,20 +36,10 @@ Actions:
 
 <tr>
     <td>3</td>
-    <td>AR,FA</td>
-    <td>24-02-2020</td>
-  </tr>
-  
-<tr>
-    <td>4</td>
-    <td>S,ZW</td>
-    <td>24-02-2020</td>
-  </tr>
-
-<tr>
-    <td>5</td>
     <td>S,AR,FA,ZW</td>
     <td>24-02-2020</td>
   </tr>
+  
+
 </table>
 
