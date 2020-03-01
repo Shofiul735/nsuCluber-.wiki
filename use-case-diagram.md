@@ -114,3 +114,76 @@
 1. Recruit post added successfully
 
 2. Event post unsuccessful
+
+========================================================
+
+
+![Use Case by Raiyan](https://github.com/Shofiul735/nsuCluber-/blob/Abrar/File%20%26%20Picture%20For%20Wiki/use.JPG)
+
+==================================4============================
+
+**Title:** Communication with club members.
+
+**Actor:** Club members.
+
+**Scenario:**
+
+1. User has to search for members, then system will show some results.
+
+2. User has to select a member.
+
+3. User has to write massage for the member.
+
+4. Then user has to send the massage.
+
+**Exception:**
+
+1. Massage can’t be sent.
+
+2. Massage not found.
+
+**Pre-condition:**
+
+1. User need to login the system.
+
+2. User has to be a club member.
+
+**Post-condition:**
+
+1. System will show a successful notice.
+
+==================================5============================
+
+**Title:** Seat reservation for club seminar.
+
+**Actor:** Club members.
+
+**Scenario:**
+
+1. User has to select a seminar. There will be list of seminar in database.
+
+2. User has to input his/her name and id no for seat reservation.
+
+3. For successful reservation, inputs will be saved in database.
+
+4. For unsuccessful reservation, inputs will not be saved in database.
+
+**Exception:**
+
+1. Seminar not found.
+
+2. Database not connected.
+
+**Pre-condition:**
+
+1. User need to login the system.
+
+2. User has to be a member.
+
+**Post-condition:**
+
+1. Seat reservation successful.
+
+2. Seat reservation unsuccessful.
+
+==================================6============================
