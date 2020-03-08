@@ -1,1 +1,1 @@
-[Ui-design for NSUCLUBER WEBSITE](https://drive.google.com/file/d/1y6rCQfspJciO-qL7YNuzUwKTcZf_Eqwf/view?usp=sharing)
+[Ui-design for NSUCLUBER WEBSITE](https://drive.google.com/file/d/1qS6AhnMdWk3java8CX3S9sV2_oe3VpZe/view?usp=sharing)
