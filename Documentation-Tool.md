@@ -8,7 +8,7 @@
 4. Support for morphology; soundex & porter stemmers (EN & RU) included.
 5.Superfast compare to other tools
 
-**Disadvantages of Sphinx:**
+**Disadvantages of PyDoc:**
 1. No live updates, but you can come close with an index + delta scheme.
 
 
