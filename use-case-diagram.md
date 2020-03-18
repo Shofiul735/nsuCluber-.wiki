@@ -193,5 +193,5 @@
 **Title:** Upcoming event schedules
 **Actor:** Club Admin
 **Scenario:**
-1. User has to select a event. That will be list of event schedules.
-2.User input event Name,Time,,date and Room-no. 
+* 1. User has to select a event. That will be list of event schedules.
+* 2.User input event Name,Time,,date and Room-no.
