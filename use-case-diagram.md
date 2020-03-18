@@ -189,3 +189,9 @@
 ==================================6============================
 
 ![Zawad](https://github.com/Shofiul735/nsuCluber-/blob/zawed/111111111111111.png)
+
+**Title:** Upcoming event schedules
+**Actor:** Club Admin
+**Scenario:**
+1. User has to select a event. That will be list of event schedules.
+2.User input event Name,Time,,date and Room-no. 
